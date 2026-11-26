@@ -9,7 +9,7 @@ def end_game(guess, wrong_guesses_made, word):
         else:
             message.msg11()
             hangman.hangman10()
-            print('\n' + '='*90)
+            print('\n' + message.LINE)
         print(f'\n(btw the correct word was {word.upper()})\n')
         print(meaning + '\n')
         message.msg12()

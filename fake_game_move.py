@@ -9,7 +9,7 @@ def fake_move(wrong_guesses_made):
     while True:
         message.msg5()
         hangman_options[unsuccessful_tries]()
-        print('\n' + '='*90)
+        print('\n' + message.LINE)
         print(f"\nLETTERS YOU'VE TRIED: {' '.join(sorted(wrong_guesses_made)).upper()}")
         user_move = input('\nYOUR GUESS: ').lower()
         if re.fullmatch(r'[a-z]', user_move) and user_move not in wrong_guesses_made:
