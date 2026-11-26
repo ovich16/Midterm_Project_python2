@@ -16,6 +16,9 @@ class LoseEnding(Ending):
         print(f'\n(btw the correct word was {self.word.upper()})\n')
 
 def end_game(guess, wrong_guesses_made, word):
+    """This function has the output of the final page and takes input to either terminate the code or go back to menu.
+    """
+
     meaning = definition.get_definition(word)
 
     if ' ' not in guess:
