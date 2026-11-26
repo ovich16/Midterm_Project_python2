@@ -1,71 +1,75 @@
+PURPLE = '\033[35m'
+RESET = '\033[0m'
+LINE = f"{PURPLE}{'='*90}{RESET}"
+
 def msg1():
     print('\033[2J\033[H', end='')
     print(f"""\n{' '*20}😈😈😈 WELCOME TO THE EVIL HANGMAN GAME!!! 😈😈😈
-{'='*90}\n
+{LINE}\n
 The rules are simple — guess the word I'm thinking of. (but I will be cheating)
 You can choose how much I will cheat by entering the level of difficulty.\n
-{'='*90}""")
+{LINE}""")
 
 def msg2():
-    print(f"""\n{'='*90}
+    print(f"""\n{LINE}
 {' '*30}Okay! Press ENTER to start ⎛⎝( ` ᢍ ´ )⎠⎞
-{'='*90}""")
+{LINE}""")
 
 def msg3():
-    print(f"""\n{'='*90}
+    print(f"""\n{LINE}
 {' '*23}Value out of range! Press ENTER to try again.
-{'='*90}""")
+{LINE}""")
 
 def msg4():
-    print(f"""\n{'='*90}
+    print(f"""\n{LINE}
 {' '*17}This value cannot be entered! Press ENTER to try again.
-{'='*90}""")
+{LINE}""")
 
 def msg5():
     print('\033[2J\033[H', end='')
     print(f"""\n{' '*19}😈😈😈 TRY TO GUESS THE WORD I AM THINKING OF! 😈😈😈
-{'='*90}\n
+{LINE}\n
 Enter a letter that you think is in the word below.\n
-{'='*90}\n
+{LINE}\n
 {' '*35 + '_ '*9}\n
-{'='*90}\n""")
+{LINE}\n""")
 
 def msg6():
-    print(f"""\n{'='*90}
+    print(f"""\n{LINE}
 {' '*27}😈😈😈 YOUR GUESS IS WRONG! 😈😈😈
 press ENTER to try again.
-{'='*90}""")
+{LINE}""")
 
 def msg7():
-    print(f"""\n{'='*90}
+    print(f"""\n{LINE}
 {' '*23}😈😈😈 YOU'VE ALREADY TRIED THIS LETTER! 😈😈😈
 press ENTER to try again.
-{'='*90}""")
+{LINE}""")
 
 def msg8():
     print('\033[2J\033[H', end='')
     print(f"""\n{' '*19}😈😈😈 TRY TO GUESS THE WORD I AM THINKING OF! 😈😈😈
-{'='*90}\n
+{LINE}\n
 Enter a letter that you think is in the word below.\n
-{'='*90}\n""")
+{LINE}\n""")
 
 def msg9():
-    print(f"""\n{'='*90}
+    print(f"""\n{LINE}
 {' '*26}😈😈😈 YOUR GUESS IS CORRECT! 😈😈😈
 press ENTER to continue.
-{'='*90}""")
+{LINE}""")
 
 def msg10():
     print('\033[2J\033[H', end='')
     print(f"""\n{' '*25}😈😈😈 CONGRATULATIONS! YOU WON! 😈😈😈
-{'='*90}""")
+{LINE}""")
 
 def msg11():
     print('\033[2J\033[H', end='')
     print(f"""\n{' '*32}😈😈😈 HAHAHA! I WON! 😈😈😈
-{'='*90}\n""")
+{LINE}\n""")
 
 def msg12():
-    print(f"""{'='*90}\n
+    print(f"""{LINE}\n
 Do you wish to play again?{' '*39}1.YES{' '*16}2.NO
-\n{'='*90}""")
+\n{LINE}""")
