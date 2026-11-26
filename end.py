@@ -20,8 +20,13 @@ def end_game(guess, wrong_guesses_made, word):
 
     if ' ' not in guess:
         ending = Ending(word)
+        result = 'WIN'
     else:
         ending = LoseEnding(word)
+        result = 'LOSE'
+
+    with open('results.txt', 'a') as f:
+        f.write(f'{result} - {word}\n')
 
     while True:
         ending.show()
