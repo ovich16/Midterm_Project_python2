@@ -1,6 +1,9 @@
 import hangman, re, message
 
 def fake_move(wrong_guesses_made):
+    """This function outputs the move text, then doesn't process the input but stores the letters that the word should not include.
+    """
+
     unsuccessful_tries = len(wrong_guesses_made)
     hangman_options = {0:hangman.hangman0,
                        1:hangman.hangman1,
