@@ -1,6 +1,9 @@
 import message
 
 def welcome_message():
+    """The function that prints the menu message, takes in the difficulty level.
+    """
+    
     while True:
         message.msg1()
         try:
