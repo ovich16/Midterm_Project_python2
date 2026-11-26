@@ -1,6 +1,9 @@
 import hangman, message, check_end, re
 
 def move(word, guess, wrong_guesses_made):
+    """This function outputs the move text, takes in a letter, checks if it is in the word, outputs the result.
+    """
+
     hangman_options = {1:hangman.hangman1,
                            2:hangman.hangman2,
                            3:hangman.hangman3,
