@@ -1,6 +1,9 @@
 import random
 
 def get_word(guesses_made):
+    """This function reads the words.txt file and chooses a random word without the letter(s) passed to the function.
+    """
+
     with open('words.txt') as f:
         words = f.read().split()
 
