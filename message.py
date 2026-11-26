@@ -2,8 +2,14 @@ PURPLE = '\033[35m'
 RESET = '\033[0m'
 LINE = f"{PURPLE}{'='*90}{RESET}"
 
+def clear_screen(func):
+    def wrapper():
+        print('\033[2J\033[H', end='')
+        func()
+    return wrapper
+
+@clear_screen
 def msg1():
-    print('\033[2J\033[H', end='')
     print(f"""\n{' '*20}😈😈😈 WELCOME TO THE EVIL HANGMAN GAME!!! 😈😈😈
 {LINE}\n
 The rules are simple — guess the word I'm thinking of. (but I will be cheating)
@@ -25,8 +31,8 @@ def msg4():
 {' '*17}This value cannot be entered! Press ENTER to try again.
 {LINE}""")
 
+@clear_screen
 def msg5():
-    print('\033[2J\033[H', end='')
     print(f"""\n{' '*19}😈😈😈 TRY TO GUESS THE WORD I AM THINKING OF! 😈😈😈
 {LINE}\n
 Enter a letter that you think is in the word below.\n
@@ -46,8 +52,8 @@ def msg7():
 press ENTER to try again.
 {LINE}""")
 
+@clear_screen
 def msg8():
-    print('\033[2J\033[H', end='')
     print(f"""\n{' '*19}😈😈😈 TRY TO GUESS THE WORD I AM THINKING OF! 😈😈😈
 {LINE}\n
 Enter a letter that you think is in the word below.\n
@@ -59,13 +65,13 @@ def msg9():
 press ENTER to continue.
 {LINE}""")
 
+@clear_screen
 def msg10():
-    print('\033[2J\033[H', end='')
     print(f"""\n{' '*25}😈😈😈 CONGRATULATIONS! YOU WON! 😈😈😈
 {LINE}""")
 
+@clear_screen
 def msg11():
-    print('\033[2J\033[H', end='')
     print(f"""\n{' '*32}😈😈😈 HAHAHA! I WON! 😈😈😈
 {LINE}\n""")
 
