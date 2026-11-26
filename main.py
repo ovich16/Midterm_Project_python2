@@ -5,6 +5,9 @@ from game_move import move
 from end import end_game
 
 def main():
+    """The main function of the game that combines all other functions from the rest of the files.
+    """
+    
     while True:
         diff_choice = welcome_message()
 
