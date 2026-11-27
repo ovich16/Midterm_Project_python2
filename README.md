@@ -2,25 +2,41 @@
 
 AUTHOR: Maria
 
-DESCRIPTION:
+## DESCRIPTION
 A terminal EvilHangman game. 
 Depending on the difficulty the user chooses, the first 1–3 guesses are always wrong, because the computer picks the word only after them. 
 Then the user tries to guess the 9-letter word in no more than 10 wrong guesses in total.
 After the game has finished, the user can choose to quit or play again.
+It is an entertaining app the purpose of which was to improve my python skills.
 
-PURPOSE: 
-It is an entertaining app the purpose of which was to improve my skills on working with git and projects with several files.
+## USAGE
 
-TODO:
-- 🫑 After executing the selected function, the program does not terminate but returns to the menu to choose another function. Exiting is only done after a specific command.
-- The functionality of your program is, if possible, spread across separate files main.py only contains function calls and their processing.
-- 🫑 All the functions apart the main are on the separate files.
-- 🌶️ Atomic commits on git. 
-- Has a README.md and requirement.txt files.
-- Uses external file to save data.
-- All data structures are used.
-- Uses API.
-- Exceptions.
-- 🌶️ Data validations.
-- No code outside of the functions, follows decompositions principles.
-- No more than 10 functions and 300 lines of code in a single file.
+
+## INSTALLATION
+1. Clone the repository
+2. Install the dependencies from requirements.txt
+3. Create a `.env` file with an API link
+4. Run the game :)
+
+## COMPLETED REQUIREMENTS
+
+## PROJECT STRUCTURE
+```
+Midterm_Project_python2/
+├── main.py                 # starts the game, main game loop
+│   ├── menu.py             # difficulty choice
+│   ├── fake_game_move.py   # first 1–3 guesses that are always wrong
+│   ├── choose_word.py      # picks a word without the guessed letters
+│   ├── game_move.py        # one move of the real game
+│   │   └── check_end.py    # checks if the game is over
+│   └── end.py              # final screen (Ending, LoseEnding), saves result
+│       └── definition.py   # loads the meaning of the word from the API
+├── message.py              # text messages and the clear_screen decorator
+├── hangman.py              # hangman drawings
+├── words.txt               # list of 9-letter words
+├── results.txt             # history of games (WIN/LOSE - word)
+├── .env                    # API link
+├── .gitignore
+├── requirements.txt
+└── README.md
+```
