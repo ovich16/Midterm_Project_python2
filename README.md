@@ -10,7 +10,7 @@ After the game has finished, the user can choose to quit or play again.
 It is an entertaining app the purpose of which was to improve my python skills.
 
 ## USAGE
-
+https://github.com/user-attachments/assets/3d4ec44d-c549-42b7-b0b2-b7b3551389b6
 
 ## INSTALLATION
 1. Clone the repository
